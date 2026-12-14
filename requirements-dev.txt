@@ -1,0 +1,2 @@
+# PyQt6 comes from the system package; this venv only provides the test runner.
+pytest>=8

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Wallpaper Selector
+Comment=Selecciona y aplica wallpapers de Wallpaper Engine
+Exec=python3 /home/krouser/Developer/personal/wallpaper-selector/wallpaper_selector.py
+Icon=preferences-desktop-wallpaper
+Terminal=false
+Categories=Utility;
+X-GNOME-Autostart-enabled=true
